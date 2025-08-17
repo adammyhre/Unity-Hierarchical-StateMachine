@@ -13,6 +13,6 @@ A flexible Hierarchical State Machine (HSM) system for Unity with support for tr
 
 ## YouTube
 
-[**HSM Implementation Video**](YOUR_VIDEO_LINK)
+[**HSM Implementation Video**](https://youtu.be/c-XoTg6Fba4)
 
 Check out my [YouTube channel](https://www.youtube.com/@git-amend?sub_confirmation=1) for more Unity deep-dives.  
