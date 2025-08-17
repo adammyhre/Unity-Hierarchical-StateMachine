@@ -1,4 +1,5 @@
 # Unity Hierarchical StateMachine
+![HSM](https://github.com/user-attachments/assets/b9c6154d-5f6d-4f2b-b49f-6060c0f1110f)
 
 A flexible Hierarchical State Machine (HSM) system for Unity with support for transition sequencing and asynchronous activities. This framework is designed for game developers who want fine-grained control over state transitions, composable activities, and the ability to structure complex logic in a maintainable way.
 
