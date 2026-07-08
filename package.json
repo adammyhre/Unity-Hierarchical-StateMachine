@@ -1,0 +1,12 @@
+{
+  "name": "com.moonsys.hsm",
+  "version": "0.1.0",
+  "displayName": "Hierarchical State Machine Framework",
+  "description": "Designed by the yt GitAmend, a Hierarchical State Machine",
+  "unity" : "6000.3",
+  "author": {
+    "name": "AdmiralSauce",
+    "email": "admiral.sauce02@gmail.com"
+  },
+  "license": "Refer to LICENSE.md file"
+}

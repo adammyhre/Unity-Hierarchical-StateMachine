@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 
 namespace HSM {
+    // A state is a node in the tree
     public abstract class State {
         public readonly StateMachine Machine;
         public readonly State Parent;

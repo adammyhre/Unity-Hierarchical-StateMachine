@@ -2,7 +2,6 @@ using System;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityUtils;
 
 namespace HSM {
     public class PlayerStateDriver : MonoBehaviour {
@@ -18,7 +17,7 @@ namespace HSM {
         State root;
 
         void Awake() {
-            rb = gameObject.GetOrAdd<Rigidbody>();
+            rb = gameObject.GetComponent<Rigidbody>();
             rb.constraints = RigidbodyConstraints.FreezeRotationX | RigidbodyConstraints.FreezeRotationZ;
 
             ctx.rb = rb;
@@ -54,7 +53,7 @@ namespace HSM {
             var path = StatePath(machine.Root.Leaf());
 
             if (path != lastPath) {
-                Logwin.Log("State", path);
+                Debug.Log("State: " + path);
                 lastPath = path;
             }
         }

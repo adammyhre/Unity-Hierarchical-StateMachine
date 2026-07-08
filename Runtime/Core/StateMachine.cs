@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 
 namespace HSM {
+    // a state machine owns the tree
     public class StateMachine {
         public readonly State Root;
         public readonly TransitionSequencer Sequencer;
